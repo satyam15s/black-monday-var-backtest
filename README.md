@@ -4,6 +4,16 @@
 
 What one-day 1% Value-at-Risk did standard volatility and tail models assign to the S&P 500 before Black Monday, and how did those forecasts behave after the crash?
 
+## My contribution
+
+I’m Satyam Singh. I built the [Black Monday event study](black_monday.py) in Python. Using S&P 500 returns through Friday, 16 October 1987, I fitted Gaussian and Student-t GARCH(1,1) models and plotted how Monday’s loss compared with each model’s forecast.
+
+Both models put the 1% downside threshold near −3.8%. The market fell **20.47%**. I then estimated how likely each model considered a loss that large. Allowing for heavier tails raised the estimated probability substantially, but even the Student-t model put it below one in a million.
+
+[My original implementation and charts](https://github.com/satyam15s/Forecasting-project/commit/d7ddc45e8c4153b01c3ef1004be4dd7d18e61a6f) · [Event study results](outputs/model_comparison.csv)
+
+## Group project
+
 This repository is a student portfolio version of the M2 group project *Heavy Tails & Black Swans* (Forecasting & Predictive Analysis, CentraleSupélec & ESSEC Business School). It is not an official school publication. The comparison uses only information available at previous closes.
 
 **Portfolio note.** Axel Prouvost prepared this repository and the rolling VaR comparison for public release. The original group remote is [satyam15s/Forecasting-project](https://github.com/satyam15s/Forecasting-project).
